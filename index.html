@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculadora Juan</title>
+</head>
+<body>
+    <div class="cuerpo-calculadora">
+        <div class="encabezado-calculadora">CASIO</div>
+        <div class="texto-encabezado">Calculadora de Juan</div>
+        
+        <div class="contenedor-pantalla">
+            <div class="pantalla" id="pantalla">0</div>
+        </div>
+        
+        <div class="cuadricula-botones-pequeños">
+            <button class="btn btn-rojo" data-accion="limpiar">AC</button>
+            <button class="btn btn-rojo" data-accion="borrar">C</button>
+            <button class="btn btn-normal-pequeño" data-operador="mrc">MRC</button>
+            <button class="btn btn-normal-pequeño" data-operador="m-">M-</button>
+            <button class="btn btn-normal-pequeño" data-operador="m+">M+</button>
+        </div>
+
+        <div class="cuadricula-botones">
+            <button class="btn btn-funcion">EURO</button>
+            <button class="btn btn-funcion">Local</button>
+            <button class="btn btn-operador" data-operador="%">%</button>
+            <button class="btn btn-operador" data-operador="/">÷</button>
+            
+            <button class="btn btn-numero" data-numero="7">7</button>
+            <button class="btn btn-numero" data-numero="8">8</button>
+            <button class="btn btn-numero" data-numero="9">9</button>
+            <button class="btn btn-operador" data-operador="*">×</button>
+            
+            <button class="btn btn-numero" data-numero="4">4</button>
+            <button class="btn btn-numero" data-numero="5">5</button>
+            <button class="btn btn-numero" data-numero="6">6</button>
+            <button class="btn btn-operador" data-operador="-">-</button>
+            
+            <button class="btn btn-numero" data-numero="1">1</button>
+            <button class="btn btn-numero" data-numero="2">2</button>
+            <button class="btn btn-numero" data-numero="3">3</button>
+            <button class="btn btn-operador btn-suma" data-operador="+">+</button>
+            
+            <button class="btn btn-numero" data-numero="0">0</button>
+            <button class="btn btn-numero" data-numero=".">.</button>
+            <button class="btn btn-operador" data-accion="igual">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
